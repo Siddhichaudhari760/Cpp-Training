@@ -1,0 +1,5 @@
+﻿  Jump Statements.cpp
+C:\Users\Admin\Documents\Cpp Training\Jump Statements\Jump Statements.cpp(18,5): error C2084: function 'int main(void)' already has a body
+      C:\Users\Admin\Documents\Cpp Training\Jump Statements\Jump Statements.cpp(4,5):
+      see previous definition of 'main'
+  

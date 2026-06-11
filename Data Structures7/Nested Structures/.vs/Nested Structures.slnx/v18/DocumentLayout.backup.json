@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Documents\\Cpp Training\\Nested Structures\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DE02DF-4FA0-41C1-8413-3E2303823B78}|Nested Structures.vcxproj|C:\\Users\\Admin\\Documents\\Cpp Training\\Nested Structures\\Nested Structures.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A5DE02DF-4FA0-41C1-8413-3E2303823B78}|Nested Structures.vcxproj|solutionrelative:Nested Structures.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Nested Structures.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Cpp Training\\Nested Structures\\Nested Structures.cpp",
+              "RelativeDocumentMoniker": "Nested Structures.cpp",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Cpp Training\\Nested Structures\\Nested Structures.cpp*",
+              "RelativeToolTip": "Nested Structures.cpp*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-31T09:39:22.543Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

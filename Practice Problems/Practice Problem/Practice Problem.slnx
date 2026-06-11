@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Hollow Diamond Pattern/Hollow Diamond Pattern.vcxproj" />
+  <Project Path="Palindrome/Palindrome.vcxproj" />
+  <Project Path="Pascal Triangle Pattern/Pascal Triangle Pattern.vcxproj" />
+  <Project Path="Reverse Bit Order/Reverse Bit Order.vcxproj" />
+  <Project Path="Reverse Number/Reverse Number.vcxproj" />
+</Solution>

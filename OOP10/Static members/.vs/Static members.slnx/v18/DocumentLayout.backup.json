@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Documents\\Cpp Training\\OOP10\\Static members\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{009DCA2C-126E-495F-BB97-27E3EB6453ED}|Static members.vcxproj|C:\\Users\\Admin\\Documents\\Cpp Training\\OOP10\\Static members\\Static members.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{009DCA2C-126E-495F-BB97-27E3EB6453ED}|Static members.vcxproj|solutionrelative:Static members.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Static members.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Cpp Training\\OOP10\\Static members\\Static members.cpp",
+              "RelativeDocumentMoniker": "Static members.cpp",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Cpp Training\\OOP10\\Static members\\Static members.cpp*",
+              "RelativeToolTip": "Static members.cpp*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-03T09:06:10.866Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

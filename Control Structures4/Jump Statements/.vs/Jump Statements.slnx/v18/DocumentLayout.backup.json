@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Documents\\Cpp Training\\Jump Statements\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5548A80B-D4E5-41FF-A5A6-083F3EEBB0AA}|Jump Statements.vcxproj|C:\\Users\\Admin\\Documents\\Cpp Training\\Jump Statements\\Jump Statements.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5548A80B-D4E5-41FF-A5A6-083F3EEBB0AA}|Jump Statements.vcxproj|solutionrelative:Jump Statements.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Jump Statements.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Cpp Training\\Jump Statements\\Jump Statements.cpp",
+              "RelativeDocumentMoniker": "Jump Statements.cpp",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Cpp Training\\Jump Statements\\Jump Statements.cpp*",
+              "RelativeToolTip": "Jump Statements.cpp*",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAuwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-29T07:31:33.646Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

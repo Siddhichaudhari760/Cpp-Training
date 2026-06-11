@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Documents\\Cpp Training\\OOP10\\this pointer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F29FB7ED-58AD-4D49-8D57-8690B6955905}|this pointer.vcxproj|C:\\Users\\Admin\\Documents\\Cpp Training\\OOP10\\this pointer\\this pointer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F29FB7ED-58AD-4D49-8D57-8690B6955905}|this pointer.vcxproj|solutionrelative:this pointer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "this pointer.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Cpp Training\\OOP10\\this pointer\\this pointer.cpp",
+              "RelativeDocumentMoniker": "this pointer.cpp",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Cpp Training\\OOP10\\this pointer\\this pointer.cpp*",
+              "RelativeToolTip": "this pointer.cpp*",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-03T07:22:13.23Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+﻿  Datatypes.cpp
+C:\Users\Admin\Documents\Cpp Training\Datatypes\Datatypes.cpp(17,13): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\Admin\Documents\Cpp Training\Datatypes\Datatypes.cpp(27,12): warning C4305: 'initializing': truncation from 'int' to 'bool'
+  Datatypes.vcxproj -> C:\Users\Admin\Documents\Cpp Training\Datatypes\x64\Debug\Datatypes.exe

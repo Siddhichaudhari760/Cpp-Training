@@ -1,0 +1,3 @@
+﻿  Union.cpp
+C:\Users\Admin\Documents\Cpp Training\Union\Union.cpp(24,15): warning C4305: '=': truncation from 'double' to 'float'
+  Union.vcxproj -> C:\Users\Admin\Documents\Cpp Training\Union\x64\Debug\Union.exe

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Documents\\Cpp Training\\OOP10\\this example\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EF2DDAFF-C699-4E98-9A7F-028FBF3D4325}|this example.vcxproj|C:\\Users\\Admin\\Documents\\Cpp Training\\OOP10\\this example\\this example.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EF2DDAFF-C699-4E98-9A7F-028FBF3D4325}|this example.vcxproj|solutionrelative:this example.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "this example.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Cpp Training\\OOP10\\this example\\this example.cpp",
+              "RelativeDocumentMoniker": "this example.cpp",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Cpp Training\\OOP10\\this example\\this example.cpp",
+              "RelativeToolTip": "this example.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-03T07:29:45.993Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Documents\\Cpp Training\\Nested if-else\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4BD61E7-3D29-4653-8C30-016E911C4551}|Nested if-else.vcxproj|C:\\Users\\Admin\\Documents\\Cpp Training\\Nested if-else\\Nested if-else.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B4BD61E7-3D29-4653-8C30-016E911C4551}|Nested if-else.vcxproj|solutionrelative:Nested if-else.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Nested if-else.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Cpp Training\\Nested if-else\\Nested if-else.cpp",
+              "RelativeDocumentMoniker": "Nested if-else.cpp",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Cpp Training\\Nested if-else\\Nested if-else.cpp*",
+              "RelativeToolTip": "Nested if-else.cpp*",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-29T07:29:32.682Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

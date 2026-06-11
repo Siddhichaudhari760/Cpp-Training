@@ -1,0 +1,3 @@
+﻿  Goto.cpp
+C:\Users\Admin\Documents\Cpp Training\Goto\Goto.cpp(25,1): warning C4102: 'label3': unreferenced label
+  Goto.vcxproj -> C:\Users\Admin\Documents\Cpp Training\Goto\x64\Debug\Goto.exe

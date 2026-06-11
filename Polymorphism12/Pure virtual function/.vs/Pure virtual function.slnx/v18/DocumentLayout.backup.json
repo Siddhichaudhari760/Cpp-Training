@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Documents\\Cpp Training\\Polymorphism12\\Pure virtual function\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D2C1114B-2486-4C3A-B46C-88F885240950}|Pure virtual function.vcxproj|C:\\Users\\Admin\\Documents\\Cpp Training\\Polymorphism12\\Pure virtual function\\Pure virtual function.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D2C1114B-2486-4C3A-B46C-88F885240950}|Pure virtual function.vcxproj|solutionrelative:Pure virtual function.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Pure virtual function.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Cpp Training\\Polymorphism12\\Pure virtual function\\Pure virtual function.cpp",
+              "RelativeDocumentMoniker": "Pure virtual function.cpp",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Cpp Training\\Polymorphism12\\Pure virtual function\\Pure virtual function.cpp*",
+              "RelativeToolTip": "Pure virtual function.cpp*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-08T08:43:40.509Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+﻿  Palindrome.cpp
+C:\Users\Admin\Desktop\Cpp Training\New folder\Practice Problem\Palindrome\Palindrome.cpp(7,12): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  Palindrome.vcxproj -> C:\Users\Admin\Desktop\Cpp Training\New folder\Practice Problem\x64\Debug\Palindrome.exe
